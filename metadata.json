@@ -1,0 +1,6 @@
+{
+  "name": "Futsal Arena Booking",
+  "description": "A dark immersive futsal court booking app with real-time schedule grid, instant booking, sparring finder, and venue management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
